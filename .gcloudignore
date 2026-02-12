@@ -1,0 +1,16 @@
+# Exclude from Cloud Function deployment
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.env
+.env.*
+*.md
+!README.md
+credentials.json
+token.json
+.venv
+venv
+*.plan.md
